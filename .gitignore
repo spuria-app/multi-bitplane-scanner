@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+corpus/
+.remember/
+scanner-spec.md
+test_phase2.py
+test_phase3.py
+*.png
+*.jpg
+*.bmp
+*.txt
